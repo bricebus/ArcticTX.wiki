@@ -8,3 +8,4 @@ Each taxonomy item...
 * Can be applied to at least one [Top-Level Categories](https://github.com/bricebus/StormshrikeTX/wiki/Top-Level-Categories)
 * Apply to zero or more [Dimensions of Life](Dimensions-of-Life).
 
+Some taxonomy items can be formed into a [Paradigm](paradigms).
