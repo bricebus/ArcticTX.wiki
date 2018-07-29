@@ -1,0 +1,1 @@
+Need to show source information for items,  (e.g. _7 Habits_).
