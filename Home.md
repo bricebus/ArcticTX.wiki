@@ -9,3 +9,5 @@ Each taxonomy item...
 * Apply to zero or more [Dimensions of Life](Dimensions-of-Life).
 
 Some taxonomy items can be formed into a [Paradigm](paradigms).
+
+Many taxonomy items have sources (Sources).
