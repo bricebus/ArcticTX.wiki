@@ -1,6 +1,6 @@
 
 * Actions/Consequences
-* Family
+* ~~Family~~ (moved to Dimensions of Life")
 * Fundamental Principles
 * Goals/Objectives
 * Human Endowements
