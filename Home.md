@@ -3,3 +3,5 @@ Welcome to the StormshrikeTX wiki!
 I need a way to organize my research into mental models, productivity, tactics, etc.
 
 StormshrikeTX is intended to be an application to organize these thoughts - cross-referencing, tagging, etc.
+
+Top-Level Categories
