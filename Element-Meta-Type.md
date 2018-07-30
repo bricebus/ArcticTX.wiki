@@ -1,4 +1,4 @@
-Every [Element](Taxonomy-Element) has an Type.
+Every [Element](Taxonomy-Element) has an Meta-Type.
 
 
 * Actions/Consequences
