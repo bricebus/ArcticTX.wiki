@@ -1,1 +1,0 @@
-Every [Element](Taxonomy-Element) has an Type.
