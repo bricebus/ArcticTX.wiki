@@ -10,4 +10,4 @@ Each taxonomy item...
 
 Some taxonomy items can be formed into a [Paradigm](paradigms).
 
-Many taxonomy items have [sources](Sources).
+I want to be able to enter [where I got information](Sources) for these various items when possible.
