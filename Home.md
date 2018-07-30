@@ -12,4 +12,4 @@ Each [Taxonomy Element](Taxonomy-Element)...
 
 Some taxonomy elements can be formed into a [Paradigm](paradigms).
 
-I want to be able to enter [where I got information](Sources) for these various items when possible.
+I want to be able to enter [where I got information](Element-Sources) for these various items when possible.
