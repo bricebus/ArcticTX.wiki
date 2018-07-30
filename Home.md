@@ -8,6 +8,6 @@ Each taxonomy element...
 * Is a member of at least one [Top-Level Category](https://github.com/bricebus/StormshrikeTX/wiki/Top-Level-Categories)
 * Apply to zero or more [Dimensions of Life](Dimensions-of-Life) (which vary per person), and the Dimensions have sub-dimensions that can also apply
 
-Some taxonomy items can be formed into a [Paradigm](paradigms).
+Some taxonomy elements can be formed into a [Paradigm](paradigms).
 
 I want to be able to enter [where I got information](Sources) for these various items when possible.
