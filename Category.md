@@ -1,0 +1,1 @@
+Every [Element](Taxonomy-Element) has a Category.  Many of these categories match the [Dimensions of Life](Dimensions-of-Life) but some do not match.
