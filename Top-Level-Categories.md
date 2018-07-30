@@ -13,7 +13,7 @@
 * Places
 * Practices/Tactics
 * Purpose/Meaning
-* Relationships
+* ~~Relationships~~ Really a combination of family/social in [Dimensions of Life](Dimensions-of-Life)
 * Roles/Responsibilities
 * Things
 * Time
