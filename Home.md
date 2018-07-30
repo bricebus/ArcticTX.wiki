@@ -5,7 +5,8 @@ I need a way to organize my research into mental models, productivity, tactics, 
 StormshrikeTX is intended to be an application to organize these thoughts - cross-referencing, tagging, etc.
 
 Each taxonomy element...
-* Is a member of at least one [Top-Level Category](https://github.com/bricebus/StormshrikeTX/wiki/Top-Level-Categories)
+* Belongs to at least one [Element Meta-Type](Element-Meta-Type)
+~~Is a member of at least one [Top-Level Category](https://github.com/bricebus/StormshrikeTX/wiki/Top-Level-Categories)~~
 * Apply to zero or more [Dimensions of Life](Dimensions-of-Life) (which vary per person), and the Dimensions have sub-dimensions that can also apply
 
 Some taxonomy elements can be formed into a [Paradigm](paradigms).
